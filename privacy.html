@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi - Dokumentasi Lapangan</title>
+<style>
+  :root { --ink:#182026; --muted:#5b6b78; --line:#dde5ec; --accent:#0b6b57; --bg:#f4f8f7; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 22px 72px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:40px 38px; box-shadow:0 12px 36px rgba(24,32,38,.06); }
+  h1 { font-size:30px; line-height:1.25; margin:0 0 8px; letter-spacing:-.4px; }
+  .lede { color:var(--muted); margin:0 0 30px; }
+  h2 { font-size:18px; margin:30px 0 8px; }
+  p, li { margin:8px 0; }
+  ul { padding-left:22px; }
+  a { color:var(--accent); }
+  .note { background:#f7faf9; border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-size:14px; color:var(--muted); }
+  .meta { margin-top:34px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  footer { text-align:center; color:var(--muted); font-size:13px; margin-top:26px; }
+  @media (max-width:560px){ .card{padding:28px 22px;} h1{font-size:26px;} }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="card">
+    <h1>Kebijakan Privasi</h1>
+    <p class="lede">Aplikasi <strong>Dokumentasi Lapangan</strong> (OAuth client <em>ptarthabintang</em>)</p>
+
+    <p>Kebijakan ini menjelaskan data apa yang diakses aplikasi Dokumentasi Lapangan, untuk apa data itu dipakai, dan bagaimana pengguna dapat mengendalikannya.</p>
+
+    <h2>1. Data yang diakses</h2>
+    <ul>
+      <li><strong>Google Drive:</strong> membuat folder, mengunggah foto lapangan, dan mengatur tautan berbagi foto yang dibuat aplikasi.</li>
+      <li><strong>Google Sheets:</strong> membaca dan menulis baris dokumentasi quantity pada spreadsheet yang ditunjuk pengguna.</li>
+      <li><strong>Alamat email akun Google:</strong> hanya untuk mengenali akun yang memberi izin OAuth.</li>
+      <li><strong>Foto dan caption Telegram:</strong> hanya untuk dokumentasi pekerjaan yang dikirim ke bot internal.</li>
+    </ul>
+    <p>Aplikasi tidak mengakses file Google lain di luar folder dan spreadsheet yang dipakai untuk dokumentasi proyek.</p>
+
+    <h2>2. Tujuan pemakaian</h2>
+    <ul>
+      <li>Membaca teks pada foto lapangan (ruas, STA, posisi, tahap progres).</li>
+      <li>Menyimpan foto ke folder Drive proyek yang sesuai.</li>
+      <li>Mencatat data quantity ke baris Google Sheets yang sesuai.</li>
+    </ul>
+
+    <h2>3. Pemrosesan oleh pihak ketiga</h2>
+    <p>Untuk membaca isi foto, gambar dapat dikirim ke layanan model visi (OpenRouter) secara sementara. Data hanya dipakai untuk menghasilkan catatan dokumentasi dan tidak dijual atau dipakai untuk periklanan.</p>
+
+    <h2>4. Penyimpanan dan retensi</h2>
+    <p>Foto disimpan di Google Drive milik pengguna dan data quantity disimpan di Google Sheets milik pengguna. Aplikasi tidak menyimpan salinan permanen di server sendiri. Data dapat dihapus kapan saja oleh pengguna langsung dari Drive atau Sheets.</p>
+
+    <h2>5. Keamanan</h2>
+    <p>Akses memakai OAuth Google dan kredensial disimpan di server n8n internal. Tautan foto dibuat agar dapat dibuka untuk pratinjau di Sheets, sesuai kebutuhan dokumentasi internal.</p>
+
+    <h2>6. Berbagi data</h2>
+    <p>Aplikasi tidak menjual, menyewakan, atau membagikan data pengguna kepada pihak lain, kecuali pemrosesan teknis yang dijelaskan di atas atau kewajiban hukum.</p>
+
+    <h2>7. Mencabut izin</h2>
+    <p>Pengguna dapat mencabut akses kapan saja melalui <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account &gt; Keamanan &gt; Akses pihak ketiga</a>. Setelah dicabut, aplikasi tidak dapat lagi mengakses Drive atau Sheets sampai pengguna memberi izin ulang.</p>
+
+    <h2>8. Kontak</h2>
+    <p>Pertanyaan tentang privasi dapat disampaikan kepada tim dokumentasi PT Artha Bintang Mahakarya melalui akun Google yang digunakan untuk memberi izin.</p>
+
+    <p class="note">Aplikasi ini dipakai secara internal oleh PT Artha Bintang Mahakarya untuk dokumentasi proyek jalan.</p>
+
+    <div class="meta">Terakhir diperbarui: 11 Desember 2026</div>
+  </div>
+  <footer><a href="index.html">Kembali ke halaman utama</a></footer>
+</main>
+</body>
+</html>
